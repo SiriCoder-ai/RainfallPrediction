@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crop Yield Prediction</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Crop Yield Prediction Per Country</h1>
+        <form id="prediction-form">
+            <div class="input-group">
+                <input type="number" placeholder="Year" required>
+                <input type="number" placeholder="Average Rainfall (mm/year)" required>
+            </div>
+            <div class="input-group">
+                <input type="number" placeholder="Pesticides (tonnes)" required>
+                <input type="number" placeholder="Average Temperature (°C)" required>
+            </div>
+            <div class="input-group">
+                <input type="number" placeholder="Area" required>
+                <input type="text" placeholder="Item" required>
+            </div>
+            <button type="submit">Predict</button>
+        </form>
+        <div class="result">
+            <h2>Predicted Yield:</h2>
+            <p id="yield-value">--</p>
+        </div>
+    </div>
+</body>
+</html>
+
